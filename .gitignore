@@ -24,3 +24,11 @@ outputs/gradcam/*
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
+
+# Model training files
+*.pth
+*.pt
+*.ckpt
+
+# Dataset split index files
+*.npy

@@ -1,0 +1,6 @@
+Model,Test Accuracy (%)
+VGG16,92.6
+DenseNet121,86.0
+MobileNetV2,85.3
+ResNet18,77.1
+Custom CNN,37.2
